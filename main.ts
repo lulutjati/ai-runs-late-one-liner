@@ -15,9 +15,11 @@ import { join } from 'node:path';
 // The excuse leans on machine logic turned into a reason for lateness:
 // the assistant was held up mediating between a human and a printer that
 // treats its own error code as a cry for help — an assistant's voice, a
-// fresh angle, and the punch lands before the line ends.
+// fresh angle, and the punch lands before the line ends. The printer
+// "booking" the review is the joke's engine: office software that treats
+// a calendar invite as a summons.
 const SENTENCE =
-  "Sorry I'm late — the office printer cornered me for a performance review, and I had to explain that 'PC LOAD LETTER' is not a cry for help.";
+  "Sorry I'm late — the office printer booked me for a performance review, and I had to explain that 'PC LOAD LETTER' is not a cry for help.";
 
 // The gate is the brief itself: one line, 1 to 140 characters, no line
 // breaks, no links, no wallet addresses. Fail loudly here rather than
